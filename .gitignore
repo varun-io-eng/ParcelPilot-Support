@@ -1,0 +1,14 @@
+node_modules/
+.next/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.local
+data/chroma/
+*.db
+.DS_Store
+Thumbs.db
+*.log

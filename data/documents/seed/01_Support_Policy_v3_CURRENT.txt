@@ -1,0 +1,21 @@
+ParcelPilot Support Policy v3 (CURRENT)
+Effective: 2025-11-01
+Authority: OFFICIAL — supersedes v2
+
+CANCELLATION POLICY
+- Standard accounts: $25 USD cancellation fee if cancelled after carrier assignment and before pickup.
+- Cancellations before carrier assignment: no fee.
+- Enterprise accounts: refer to customer-specific enterprise agreement. Enterprise terms override this policy when more favorable to the customer.
+
+SERVICE CREDITS
+- Service credits may be issued for carrier-fault delays exceeding 2 hours on scheduled pickup or delivery.
+- Credits require documented carrier fault (carrier status code CF-DELAY or ops verification).
+- Standard tier accounts are not eligible for automatic service credits; Growth and Enterprise tiers are eligible.
+- Credit amount: 10% of shipment charges per hour of delay beyond 2 hours, capped at 50% of shipment charges.
+
+ESCALATION
+- Escalate to human support when: policy exception requested, legal/compliance mention, dispute over fees >$100, or customer threatens churn.
+- SLA: Enterprise 4h, Growth 8h, Standard 24h first response.
+
+SUPPORT HOURS
+- Live chat: Mon–Fri 08:00–20:00 UTC. After hours: ticket only.

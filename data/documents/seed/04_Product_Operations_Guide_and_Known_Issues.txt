@@ -1,0 +1,16 @@
+Product Operations Guide and Known Issues
+Authority: PRODUCT DOCUMENTATION
+
+KNOWN ISSUES (as of 2026-03-01)
+KI-042: Label printing fails silently in dashboard when browser ad-blockers are enabled. Workaround: disable ad-blocker or use API label endpoint. Fix targeted Q2 2026.
+KI-038: Tracking sync delay up to 4 hours for RoadLink carrier. Not a platform bug.
+KI-051: Bulk upload CSV validation error on international postal codes — patch 2.14.3.
+
+CARRIER FAULT CODES
+- CF-DELAY: Carrier acknowledged delay
+- CF-NOSHOW: Carrier missed scheduled pickup window
+- CF-DAMAGE: Carrier reported damage in transit
+
+PICKUP DELAY MEASUREMENT
+- Delay = actual_pickup_at minus pickup_scheduled_at (when carrier at fault).
+- Ops must verify CF-DELAY or CF-NOSHOW before issuing credits.

@@ -1,0 +1,22 @@
+Cancellation and Service Credit SOP v4
+Authority: OPERATIONAL SOP — follows policy v3 and customer agreements
+
+CANCELLATION WORKFLOW
+1. Verify order status and account tier.
+2. Check customer agreement for fee waivers or allowances.
+3. Count cancellations used this calendar month against enterprise allowance.
+4. If enterprise allowance not exhausted AND agreement waives fees → no fee.
+5. If standard/growth without waiver → apply policy v3 fee ($25) when applicable.
+6. If order already picked up → cancellation not permitted; offer return shipment quote.
+
+SERVICE CREDIT WORKFLOW
+1. Confirm delay duration (scheduled vs actual pickup/delivery timestamp).
+2. Verify carrier fault via carrier status or ops notes.
+3. Confirm account tier eligibility (Growth/Enterprise only).
+4. Calculate credit: 10% of shipment charge per hour beyond 2-hour threshold, max 50%.
+5. Create credit memo ticket; do not auto-apply without confirmation for amounts >$200.
+
+ESCALATION TRIGGERS
+- Customer disputes carrier fault attribution
+- Credit calculation exceeds $500
+- Legal or contract interpretation required

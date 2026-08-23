@@ -1,0 +1,23 @@
+Northstar Logistics Enterprise Agreement
+Account: ACC-NSL
+Authority: CUSTOMER AGREEMENT — overrides general policy when more favorable
+
+TERM: 2025-01-01 to 2027-12-31
+
+CANCELLATION TERMS
+- Up to 5 cancellations per calendar month with zero cancellation fee, regardless of order status prior to pickup.
+- After 5 cancellations in a month, standard policy v3 fees apply unless ops approves exception.
+- Cancellations after physical pickup are not permitted.
+
+SERVICE LEVEL
+- Support SLA: 4-hour first response
+- Dedicated account manager
+- Service credits eligible for carrier-fault delays per SOP v4
+
+SERVICE CREDITS
+- Northstar is eligible for service credits on carrier-fault delays per SOP v4.
+- Credits may be applied automatically up to $200 per incident without manager approval.
+
+BILLING
+- Net-30 invoicing
+- Volume discount 12% on standard rates

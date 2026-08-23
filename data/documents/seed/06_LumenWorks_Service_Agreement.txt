@@ -1,0 +1,20 @@
+LumenWorks Service Agreement
+Account: ACC-LWM
+Authority: CUSTOMER AGREEMENT — overrides general policy when more favorable
+
+TERM: 2025-06-01 to 2026-05-31
+
+CANCELLATION TERMS
+- Growth tier: $25 cancellation fee per policy v3 when cancelling after carrier assignment.
+- No monthly cancellation allowance.
+- Waivers require ops manager approval.
+
+SERVICE LEVEL
+- Support SLA: 8-hour first response
+- Service credits eligible for carrier-fault delays per SOP v4
+
+SERVICE CREDITS
+- Eligible per SOP v4. Manual approval required for credits over $100.
+
+PRODUCT SUPPORT
+- LumenWorks has access to beta features including bulk label API.

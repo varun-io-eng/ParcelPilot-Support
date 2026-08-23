@@ -1,0 +1,172 @@
+{
+  "reference_time_utc": "2026-03-15T09:00:00Z",
+  "accounts": [
+    {
+      "account_id": "ACC-NSL",
+      "account_name": "Northstar Logistics",
+      "tier": "Enterprise",
+      "agreement_doc": "05_Northstar_Logistics_Enterprise_Agreement",
+      "support_sla_hours": 4,
+      "monthly_cancellation_allowance": 5,
+      "cancellation_fee_waived": true,
+      "service_credit_eligible": true,
+      "primary_contact": "ops@northstarlogistics.com"
+    },
+    {
+      "account_id": "ACC-LWM",
+      "account_name": "LumenWorks",
+      "tier": "Growth",
+      "agreement_doc": "06_LumenWorks_Service_Agreement",
+      "support_sla_hours": 8,
+      "monthly_cancellation_allowance": 0,
+      "cancellation_fee_waived": false,
+      "service_credit_eligible": true,
+      "primary_contact": "support@lumenworks.io"
+    },
+    {
+      "account_id": "ACC-BLU",
+      "account_name": "BluePeak Retail",
+      "tier": "Standard",
+      "agreement_doc": null,
+      "support_sla_hours": 24,
+      "monthly_cancellation_allowance": 0,
+      "cancellation_fee_waived": false,
+      "service_credit_eligible": false,
+      "primary_contact": "logistics@bluepeak.com"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-1001",
+      "account_id": "ACC-NSL",
+      "status": "pickup_scheduled",
+      "carrier": "FastFreight",
+      "service_level": "standard",
+      "created_at": "2026-03-14T14:30:00Z",
+      "pickup_scheduled_at": "2026-03-15T08:00:00Z",
+      "pickup_actual_at": null,
+      "destination": "Chicago, IL",
+      "weight_kg": 42.5,
+      "cancellation_fee_usd": 0,
+      "cancellable": true,
+      "notes": "Enterprise account — fee waived per agreement"
+    },
+    {
+      "order_id": "ORD-1042",
+      "account_id": "ACC-NSL",
+      "status": "in_transit",
+      "carrier": "FastFreight",
+      "service_level": "express",
+      "created_at": "2026-03-13T09:00:00Z",
+      "pickup_scheduled_at": "2026-03-13T11:00:00Z",
+      "pickup_actual_at": "2026-03-13T14:15:00Z",
+      "destination": "Detroit, MI",
+      "weight_kg": 18.0,
+      "cancellation_fee_usd": 0,
+      "cancellable": false,
+      "notes": "Pickup delayed 3h 15m — carrier fault documented"
+    },
+    {
+      "order_id": "ORD-2008",
+      "account_id": "ACC-LWM",
+      "status": "pickup_scheduled",
+      "carrier": "RoadLink",
+      "service_level": "standard",
+      "created_at": "2026-03-14T16:00:00Z",
+      "pickup_scheduled_at": "2026-03-16T10:00:00Z",
+      "pickup_actual_at": null,
+      "destination": "Austin, TX",
+      "weight_kg": 8.2,
+      "cancellation_fee_usd": 25,
+      "cancellable": true,
+      "notes": "Standard cancellation fee applies"
+    },
+    {
+      "order_id": "ORD-3011",
+      "account_id": "ACC-BLU",
+      "status": "delivered",
+      "carrier": "RoadLink",
+      "service_level": "standard",
+      "created_at": "2026-03-10T08:00:00Z",
+      "pickup_scheduled_at": "2026-03-10T10:00:00Z",
+      "pickup_actual_at": "2026-03-10T10:30:00Z",
+      "destination": "Denver, CO",
+      "weight_kg": 5.0,
+      "cancellation_fee_usd": 0,
+      "cancellable": false,
+      "notes": "Delivered"
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "TKT-5001",
+      "account_id": "ACC-NSL",
+      "order_id": "ORD-1042",
+      "subject": "Late pickup — service credit request",
+      "category": "service_credit",
+      "priority": "high",
+      "status": "open",
+      "created_at": "2026-03-13T15:00:00Z",
+      "sla_due_at": "2026-03-13T19:00:00Z",
+      "resolution": null,
+      "tags": ["carrier_fault", "pickup_delay"]
+    },
+    {
+      "ticket_id": "TKT-5002",
+      "account_id": "ACC-LWM",
+      "order_id": "ORD-2008",
+      "subject": "Label printing failure in dashboard",
+      "category": "product_issue",
+      "priority": "medium",
+      "status": "open",
+      "created_at": "2026-03-14T17:30:00Z",
+      "sla_due_at": "2026-03-15T01:30:00Z",
+      "resolution": null,
+      "tags": ["label_print", "known_issue"]
+    },
+    {
+      "ticket_id": "TKT-5003",
+      "account_id": "ACC-LWM",
+      "order_id": null,
+      "subject": "Label printing failure — second report",
+      "category": "product_issue",
+      "priority": "medium",
+      "status": "open",
+      "created_at": "2026-03-14T18:45:00Z",
+      "sla_due_at": "2026-03-15T02:45:00Z",
+      "resolution": null,
+      "tags": ["label_print", "known_issue"]
+    },
+    {
+      "ticket_id": "TKT-4990",
+      "account_id": "ACC-NSL",
+      "order_id": "ORD-1001",
+      "subject": "Cancellation fee for ORD-1001",
+      "category": "billing",
+      "priority": "low",
+      "status": "closed",
+      "created_at": "2026-03-01T10:00:00Z",
+      "sla_due_at": "2026-03-01T14:00:00Z",
+      "resolution": "Applied $50 cancellation fee per standard policy.",
+      "tags": ["cancellation", "incorrect_resolution"]
+    },
+    {
+      "ticket_id": "TKT-4988",
+      "account_id": "ACC-BLU",
+      "order_id": "ORD-3011",
+      "subject": "Tracking not updating",
+      "category": "shipment_status",
+      "priority": "low",
+      "status": "closed",
+      "created_at": "2026-03-11T09:00:00Z",
+      "sla_due_at": "2026-03-12T09:00:00Z",
+      "resolution": "Carrier sync delay resolved within 24h.",
+      "tags": ["tracking"]
+    }
+  ],
+  "cancellations_this_month": {
+    "ACC-NSL": 2,
+    "ACC-LWM": 1,
+    "ACC-BLU": 0
+  }
+}
