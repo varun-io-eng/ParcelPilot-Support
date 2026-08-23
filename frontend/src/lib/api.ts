@@ -25,9 +25,21 @@ export interface ChatResponse {
   pending_action?: PendingAction | null;
 }
 
-export async function fetchUsers(): Promise<User[]> {
-  const res = await fetch(`${API}/api/users`);
+async function handleResponse<T>(res: Response): Promise<T> {
+  if (!res.ok) {
+    const errorText = await res.text();
+    throw new Error(errorText || `Request failed with status ${res.status}`);
+  }
+
   return res.json();
+}
+
+export async function fetchUsers(): Promise<User[]> {
+  const res = await fetch(`${API}/api/users`, {
+    cache: "no-store",
+  });
+
+  return handleResponse<User[]>(res);
 }
 
 export async function sendChat(
@@ -36,11 +48,16 @@ export async function sendChat(
 ): Promise<ChatResponse> {
   const res = await fetch(`${API}/api/chat`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ messages, user_key: userKey }),
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      messages,
+      user_key: userKey,
+    }),
   });
-  if (!res.ok) throw new Error(await res.text());
-  return res.json();
+
+  return handleResponse<ChatResponse>(res);
 }
 
 export async function confirmAction(
@@ -50,13 +67,28 @@ export async function confirmAction(
 ): Promise<Record<string, unknown>> {
   const res = await fetch(`${API}/api/actions/confirm`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ action_id: actionId, confirmed, user_key: userKey }),
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      action_id: actionId,
+      confirmed,
+      user_key: userKey,
+    }),
   });
-  return res.json();
+
+  return handleResponse<Record<string, unknown>>(res);
 }
 
-export async function fetchOpsIssues(userKey = "ops") {
-  const res = await fetch(`${API}/api/ops/issues?user_key=${userKey}`);
-  return res.json();
+export async function fetchOpsIssues(
+  userKey = "ops",
+): Promise<Record<string, unknown>[]> {
+  const res = await fetch(
+    `${API}/api/ops/issues?user_key=${encodeURIComponent(userKey)}`,
+    {
+      cache: "no-store",
+    },
+  );
+
+  return handleResponse<Record<string, unknown>[]>(res);
 }
